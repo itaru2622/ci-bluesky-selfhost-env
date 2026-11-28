@@ -1,3 +1,10 @@
+2026-11-28T20:09:16 ;   f57c45d34 ; matthieusieben ; ozone: test ozone's own healthcheck (#6068) ;
+2026-11-28T19:18:13 ;   eb87094ab ; matthieusieben ; dev-env: fix uniqueLockId hanging after 1000 calls (#6067) ;
+2026-11-28T17:56:58 ;   3b56112c7 ; matthieusieben ; Stop shipping compiled test files in common and api dist (#6065) ;
+2026-11-28T17:18:13 ;   319f12cd0 ; matthieusieben ; ozone: let dev-env allocate the 3p labeler's port in tests (#6064) ;
+2026-11-28T13:41:18 ;   4f13ffcb8 ; matthieusieben ; ozone: document batched report and fixture creation for tests (#6057) ;
+2026-11-27T16:53:24 ;   14df76daf ; 41898282+github-actions[bot] ; Version packages (#6059) ; (tag: refs/tags/@atproto/pds@0.5.69, tag: refs/tags/@atproto/oauth-provider@0.27.5, tag: refs/tags/@atproto/dev-env@0.7.25, tag: refs/tags/@atproto/bsky@0.5.24, tag: refs/tags/@atproto/api@0.32.9)
+2026-11-27T16:39:16 ;   32e537ed8 ; devinivy ; feat(pds): migrate existing accounts to spaces readiness (#5981) ;
 2026-11-27T19:23:07 ;   a422d2c13 ; 41898282+github-actions[bot] ; Version packages (#6054) ; (tag: refs/tags/@atproto/pds@0.5.68, tag: refs/tags/@atproto/ozone@0.16.8, tag: refs/tags/@atproto/lex-server@0.3.2, tag: refs/tags/@atproto/lex-cli@0.10.22, tag: refs/tags/@atproto/dev-env@0.7.24, tag: refs/tags/@atproto/bsync@0.1.14, tag: refs/tags/@atproto/bsky@0.5.23, tag: refs/tags/@atproto/api@0.32.8, tag: refs/tags/@atproto-labs/opentelemetry-node@0.7.0)
 2026-11-27T19:09:11 ;   6d6ec7557 ; matthieusieben ; ozone: migrate tests to vitest and load the dev-env graph once per worker (#6056) ;
 2026-11-27T18:52:50 ;   3d7a1a6ee ; matthieusieben ; lex-server: give upgraded WebSocket requests a 101 status on Node.js (#6055) ;
