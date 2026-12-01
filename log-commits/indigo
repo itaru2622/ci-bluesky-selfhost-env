@@ -1,0 +1,11 @@
+2026-11-30T13:22:41 ;   c6fa5eee ; bnewbold ; lthash implementation (for spaces) (#1570) ;
+2026-11-30T13:22:26 ;   c9d293d0 ; bnewbold ; fix doc string ref ;
+2026-11-30T13:15:37 ;   d215c89b ; bnewbold ; switch back to Hasher per Hash ;
+2026-11-27T18:55:11 ;   53951719 ; bnewbold ; reorder struct fields ;
+2026-11-27T18:53:52 ;   120a0999 ; bnewbold ; add Equal() helper, and prevent '==' ;
+2026-11-27T18:47:38 ;   2eaa525b ; bnewbold ; more polish ;
+2026-11-27T18:40:48 ;   7533f873 ; bnewbold ; tweak docs and remove stack leackage ;
+2026-11-27T18:23:05 ;   553f9706 ; bnewbold ; lthash: iterate on interface/implementation ;
+2026-11-27T15:54:33 ;   8bdbe945 ; bnewbold ; Apply batched suggestions from code review ;
+2026-11-25T18:31:42 ;   a73206cb ; bnewbold ; go mod tidy ;
+2026-11-25T18:28:57 ;   4bd28676 ; bnewbold ; lthash implementation ;
