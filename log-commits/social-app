@@ -1,3 +1,16 @@
+2026-12-02T11:43:00 ;   09f5d46c6 ; spencerfpope ; Find group chats by name in chat search, and shade the share sheet's chats (#12469) ;
+2026-12-02T10:31:14 ;   8d26bbe53 ; git ; Atmosphere tab refactor (#12503) ;
+2026-12-02T11:30:53 ;   8697a0131 ; spencerfpope ; [APP-3853] Share a post as an image (#12493) ;
+2026-12-02T17:45:48 ;   346cb0796 ; mozzius ; [APP-4082] Resize the App Clip web view with its window on iPad (#12537) ;
+2026-12-02T10:37:53 ;   e8cb39302 ; spencerfpope ; Log why opening an app from the share sheet failed (#12494) ;
+2026-12-02T10:37:48 ;   d67db6c4b ; spencerfpope ; [APP-4050] Hide the share sheet's chat grid when there are no chats (#12492) ;
+2026-12-02T17:36:19 ;   305393d6f ; mozzius ; Mount web video embeds before they scroll into view (#12578) ;
+2026-12-02T17:17:09 ;   3083432f4 ; mozzius ; Fix context menu position, reaction hit targets and accidental selection (#12571) ;
+2026-12-02T16:39:58 ;   e3771c271 ; mozzius ; [APP-4092] Stop refetching empty feeds that still have a cursor (#12557) ;
+2026-12-02T09:28:51 ;   0f3b0a9dc ; spencerfpope ; Swap the default chat reactions 😆 and 😢 for 😂 and 😭 (#12565) ;
+2026-12-02T12:04:55 ;   42a42df08 ; mozzius ; Ignore mediabunny's guarded transferToFixedLength in the web browser support check (#12572) ;
+2026-12-02T02:21:55 ;   b742690c4 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-02T01:10:58 ;   b73c00bb2 ; mozzius ; Bump @bsky.app/video-compressor to 0.3.3 and pin mediabunny 1.66.5 (#12564) ;
 2026-12-01T20:34:59 ;   78aeffea6 ; foysal ; Handle moderation inbox push notifications (#12267) ;
 2026-11-30T18:36:14 ;   76671eec0 ; 260543580+ds-boyce ; Split Storybook into lazy-loaded pages (#12523) ;
 2026-12-01T02:21:33 ;   d3cca7547 ; 1270099+pfrazee ; Nightly source-language update ;

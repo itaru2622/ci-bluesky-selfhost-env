@@ -1,3 +1,7 @@
+2026-12-02T10:57:57 ;   494f8525e ; michael.black ; Add kind filtering to Atmosphere activity recommendations (#6095) ;
+2026-12-02T15:28:13 ;   a05808787 ; matthieusieben ; fetch-node, pds: resolve user-named hosts with a dns.Resolver instead of dns.lookup (#6060) ;
+2026-12-02T14:16:59 ;   9318bf15b ; matthieusieben ; dev-infra: quote forwarded args, run with bash, exit 130 on SIGINT, document no-docker mode (#6072) ;
+2026-12-02T11:30:55 ;   d20638df5 ; matthieusieben ; dev-infra: only the outermost wrapper clears the database (#6071) ;
 2026-12-01T12:13:01 ;   675396f34 ; michael.black ; Return up to three subjects in Atmosphere V2 actor groups (#6088) ;
 2026-12-01T11:46:13 ;   62331a5da ; foysal ; Restore Ozone message takedown events (#6049) ;
 2026-11-30T21:20:37 ;   fe4a2fe44 ; 41898282+github-actions[bot] ; Version packages (#6091) ; (tag: refs/tags/@atproto/pds@0.6.1, tag: refs/tags/@atproto/oauth-provider@0.28.1, tag: refs/tags/@atproto/oauth-provider-ui@0.11.4, tag: refs/tags/@atproto/oauth-provider-api@0.12.3, tag: refs/tags/@atproto/dev-env@0.7.29)
