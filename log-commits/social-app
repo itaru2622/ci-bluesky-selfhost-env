@@ -1,3 +1,8 @@
+2026-12-03T14:36:57 ;   971333c9d ; mozzius ; Fix ja/ro plural placeholders failing intl lint (#12586) ; (tag: refs/tags/1.139.0)
+2026-12-03T14:32:42 ;   3e2f7d6b9 ; mozzius ; Fix the nightly Maestro E2E run (#12584) ;
+2026-12-03T14:26:23 ;   5c26c0b00 ; mozzius ; Bump bskyembed to Preact 11 (#12585) ;
+2026-12-03T13:27:41 ;   506da7a8e ; mozzius ; v1.139.0 release prep (#12583) ;
+2026-12-03T02:22:36 ;   5a51f1bcb ; 1270099+pfrazee ; Nightly source-language update ;
 2026-12-02T11:43:00 ;   09f5d46c6 ; spencerfpope ; Find group chats by name in chat search, and shade the share sheet's chats (#12469) ;
 2026-12-02T10:31:14 ;   8d26bbe53 ; git ; Atmosphere tab refactor (#12503) ;
 2026-12-02T11:30:53 ;   8697a0131 ; spencerfpope ; [APP-3853] Share a post as an image (#12493) ;

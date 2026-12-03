@@ -1,3 +1,11 @@
+2026-12-03T13:10:58 ;   28e642301 ; 41898282+github-actions[bot] ; Version packages (#6093) ; (tag: refs/tags/@atproto/sync@0.4.35, tag: refs/tags/@atproto/pds@0.6.2, tag: refs/tags/@atproto/ozone@0.16.11, tag: refs/tags/@atproto/oauth-provider@0.28.2, tag: refs/tags/@atproto/oauth-client-node@0.5.23, tag: refs/tags/@atproto/lexicon-resolver@0.4.43, tag: refs/tags/@atproto/lex@0.8.1, tag: refs/tags/@atproto/lex-installer@0.2.17, tag: refs/tags/@atproto/identity@0.5.29, tag: refs/tags/@atproto/dev-env@0.7.30, tag: refs/tags/@atproto/bsky@0.5.28, tag: refs/tags/@atproto/api@0.33.0, tag: refs/tags/@atproto-labs/handle-resolver-node@0.2.21, tag: refs/tags/@atproto-labs/fetch-node@0.6.0)
+2026-12-03T12:25:33 ;   bc47cf352 ; git ; Align Atmosphere discovery mute filtering with Timeline V2 (#6111) ;
+2026-12-03T11:54:40 ;   3e80e2d7b ; michael.black ; APP-3774: Populate external modality views in feeds (#5819) ;
+2026-12-03T09:44:22 ;   b8aa453fe ; git ; Align gallery associations across record views and embeds (#6110) ;
+2026-12-03T09:31:44 ;   bd67b9037 ; git ; Unify livestream liveness across modality views (#6109) ;
+2026-12-03T10:11:10 ;   024939fb6 ; mozzius ; ozone: serve post versions and reported versions (APP-4017) (#6033) ;
+2026-12-02T17:10:15 ;   f6082330b ; 15894818+treethought ; bsky: add post version history (#6012) ;
+2026-12-02T15:59:18 ;   f80d3e37d ; 4732915+cuducos ; Cleans up feed re-routing to new recommendation service (#6099) ;
 2026-12-02T10:57:57 ;   494f8525e ; michael.black ; Add kind filtering to Atmosphere activity recommendations (#6095) ;
 2026-12-02T15:28:13 ;   a05808787 ; matthieusieben ; fetch-node, pds: resolve user-named hosts with a dns.Resolver instead of dns.lookup (#6060) ;
 2026-12-02T14:16:59 ;   9318bf15b ; matthieusieben ; dev-infra: quote forwarded args, run with bash, exit 130 on SIGINT, document no-docker mode (#6072) ;
