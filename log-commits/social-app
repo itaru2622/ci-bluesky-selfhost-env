@@ -1,3 +1,16 @@
+2026-12-04T20:42:29 ;   1f3feedfb ; mozzius ; Fix Metro cache hits skipping worklet file generation (#12383) ;
+2026-12-04T19:55:01 ;   dfd134b80 ; mozzius ; [APP-4107] Fix bskyembed video playback in Safari (#12605) ;
+2026-12-04T10:53:48 ;   bf20453ba ; spencerfpope ; Share and save the post card without the sky (#12592) ;
+2026-12-04T09:49:18 ;   d176c7cff ; git ; Add feature-flagged Atmosphere embeds to posts (#12603) ;
+2026-12-04T16:02:38 ;   ac6fdc40f ; mozzius ; [APP-4107] Play bskyembed videos with @bsky.app/hls (#12581) ;
+2026-12-04T16:01:35 ;   28e6e857c ; mozzius ; Only bundle the parts of mediabunny we use (#12589) ;
+2026-12-04T02:18:26 ;   f73eb095f ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-03T15:59:24 ;   6728d5fb4 ; 260543580+ds-boyce ; Fix missing background color for takendown screens (#12598) ;
+2026-12-03T15:55:48 ;   3a93d7550 ; git ; Bump version 1.140.0 (#12599) ;
+2026-12-03T15:34:33 ;   52af06ce5 ; git ; Refresh Atmosphere cards and activity feed layouts (#12596) ;
+2026-12-03T12:58:37 ;   a410c1fdd ; 260543580+ds-boyce ; Open account status from notification links (#12597) ;
+2026-12-03T12:11:14 ;   4d437e060 ; 260543580+ds-boyce ; Show good standing in moderation inbox (#12595) ;
+2026-12-03T12:10:54 ;   42568d091 ; 260543580+ds-boyce ; Show success toast after reporting content (#12594) ;
 2026-12-03T14:36:57 ;   971333c9d ; mozzius ; Fix ja/ro plural placeholders failing intl lint (#12586) ; (tag: refs/tags/1.139.0)
 2026-12-03T14:32:42 ;   3e2f7d6b9 ; mozzius ; Fix the nightly Maestro E2E run (#12584) ;
 2026-12-03T14:26:23 ;   5c26c0b00 ; mozzius ; Bump bskyembed to Preact 11 (#12585) ;
