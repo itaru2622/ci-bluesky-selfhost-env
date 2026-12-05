@@ -1,3 +1,5 @@
+2026-12-05T02:16:00 ;   2d7958871 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-04T15:55:32 ;   e4245599f ; git ; Add Iris publication recommendations to Atmosphere (#12608) ;
 2026-12-04T20:42:29 ;   1f3feedfb ; mozzius ; Fix Metro cache hits skipping worklet file generation (#12383) ;
 2026-12-04T19:55:01 ;   dfd134b80 ; mozzius ; [APP-4107] Fix bskyembed video playback in Safari (#12605) ;
 2026-12-04T10:53:48 ;   bf20453ba ; spencerfpope ; Share and save the post card without the sky (#12592) ;
