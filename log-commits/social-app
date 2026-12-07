@@ -1,0 +1,7 @@
+2026-12-07T13:54:21 ;   24ca7c1cc ; spencerfpope ; Add Germ DM to the share sheet (#12588) ;
+2026-12-07T18:13:14 ;   b51e775ed ; mozzius ; [APP-4148] Bump react-native-keyboard-controller to 1.25.0 (#12616) ;
+2026-12-07T11:06:01 ;   10a745692 ; spencerfpope ; [APP-4112] Show placeholders in the chat dialog until recent chats load (#12579) ;
+2026-12-07T11:05:52 ;   5bd470074 ; spencerfpope ; Treat posts quoting logged-in-only authors as logged-in only when sharing (#12593) ;
+2026-12-07T17:05:57 ;   e80ec408c ; mozzius ; [APP-4149] Fall back to an <img> decode when createImageBitmap rejects 'from-image' (#12617) ;
+2026-12-07T16:00:51 ;   7c38a95e6 ; foysal ; Preserve moderation pushes and show appeal outcomes (#12606) ;
+2026-12-07T15:40:49 ;   61117663c ; alexperezcoria ; Don't show "Image saved" toast when downloading an image on web (#12615) ;
