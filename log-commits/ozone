@@ -1,2 +1,5 @@
+2026-12-08T10:40:26 ;   ad5f763 ; gcwill70 ; show timestamps in local time in mod analytics (#708) ;
+2026-12-08T16:32:35 ;   70d2599 ; mozzius ; bump bundled @atproto/ozone to 0.16.13 for getPostVersions (#700) ;
+2026-12-08T16:32:35 ;   30ef541 ; mozzius ; Show post versions for edited posts (APP-4018) (#688) ;
 2026-12-07T13:46:34 ;   e4829c9 ; gcwill70 ; add page size selection to mod analytics page (#704) ;
 2026-12-07T13:46:23 ;   8f28ccd ; gcwill70 ; workspace: add `no-action` protection (#705) ;

@@ -1,3 +1,16 @@
+2026-12-08T14:17:40 ;   6ba4de46e ; mozzius ; Edit posts tweaks (#12636) ;
+2026-12-08T03:55:52 ;   f1725f3ea ; spencerfpope ; Save the full story image from the Instagram Story screen (#12624) ;
+2026-12-08T03:55:38 ;   784390fa0 ; spencerfpope ; [APP-4160] Stop Android sheets dragging while a horizontal ScrollView scrolls (#12620) ;
+2026-12-08T02:16:50 ;   cba4bcfa2 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-07T18:28:34 ;   f8357829f ; 49699333+dependabot[bot] ; Bump the actions group across 1 directory with 6 updates (#12623) ;
+2026-12-07T16:12:02 ;   f0662df51 ; 260543580+ds-boyce ; Set app config stale time to five minutes (#12627) ;
+2026-12-07T18:10:02 ;   bdde94e48 ; git ; Document Dependabot cooldown exception for Docker images (#12628) ;
+2026-12-08T01:27:53 ;   d16787c1d ; mozzius ; Edit posts (#12551) ;
+2026-12-07T17:21:03 ;   a06efa4e1 ; git ; Add feedback to the Atmosphere header (#12626) ;
+2026-12-07T15:00:22 ;   835351a91 ; 260543580+ds-boyce ; Add focused session-expiry diagnostics (#12610) ;
+2026-12-07T13:43:21 ;   d4edd2e67 ; 260543580+ds-boyce ; Fix ogcard rendering of empty HarfBuzz glyph runs (#12625) ;
+2026-12-07T16:10:04 ;   f247cba54 ; spencerfpope ; Share sheet design QA polish (#12621) ;
+2026-12-07T14:35:34 ;   44fa190bc ; git ; Use quote-link thumbnails for article cards (#12622) ;
 2026-12-07T13:54:21 ;   24ca7c1cc ; spencerfpope ; Add Germ DM to the share sheet (#12588) ;
 2026-12-07T18:13:14 ;   b51e775ed ; mozzius ; [APP-4148] Bump react-native-keyboard-controller to 1.25.0 (#12616) ;
 2026-12-07T11:06:01 ;   10a745692 ; spencerfpope ; [APP-4112] Show placeholders in the chat dialog until recent chats load (#12579) ;
