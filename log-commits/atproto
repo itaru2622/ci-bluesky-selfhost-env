@@ -1,3 +1,4 @@
+2026-12-08T22:58:56 ;   7081935c7 ; foysal ; Skip PDS invite history on open-registration account lookups (#6094) ;
 2026-12-08T15:32:33 ;   be6ddda6e ; foysal ; Block self-service account deletion confirmation after takedown (#6136) ;
 2026-12-07T17:46:57 ;   7efcd999f ; 15894818+treethought ; bsky: simplify search routing (#6143) ;
 2026-12-07T18:28:53 ;   b20642119 ; 41898282+github-actions[bot] ; Version packages (#6142) ; (tag: refs/tags/@atproto/dev-env@0.8.6, tag: refs/tags/@atproto/bsky@0.5.35, tag: refs/tags/@atproto/api@0.33.3)
