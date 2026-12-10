@@ -1,3 +1,10 @@
+2026-12-10T10:00:33 ;   b570016ae ; 260543580+ds-boyce ; Set minimum post view count to 1 (#12655) ;
+2026-12-10T02:20:34 ;   263137dcf ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-09T15:29:24 ;   6dd98c680 ; git ; Use base analytics in native landing entry hook (#12650) ;
+2026-12-10T05:53:53 ;   3bbd509d9 ; 158121497+tomo-x7 ; Add "Post with tag" and "Copy tag" to the tag menu (#12637) ;
+2026-12-09T22:47:26 ;   cada174b6 ; mozzius ; Turn the edit countdown red for the last 10 seconds (#12647) ;
+2026-12-09T22:13:58 ;   40440cc96 ; mozzius ; [APP-4180] Edit posts NUX (#12648) ;
+2026-12-09T14:09:22 ;   a65ac737e ; git ; Fix Home and End keys in web search autocomplete (#12649) ;
 2026-12-09T15:01:40 ;   59a589e48 ; lonk ; Support Ctrl/Cmd+Enter to save and close alt-text dialogs on web (#12547) ;
 2026-12-09T22:00:59 ;   5f11792bd ; mozzius ; [APP-4178] Fix GIFs stopping after two loops in Safari (#12644) ;
 2026-12-09T20:58:13 ;   5fead441f ; mozzius ; [APP-4179] Fix unlisted Vimeo videos not playing in the embed player (#12643) ;

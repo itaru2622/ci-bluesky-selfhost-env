@@ -1,3 +1,5 @@
+2026-12-10T09:56:29 ;   ef4180c2 ; matthieusieben ; automod: don't forward x-ratelimit-bypass on cross-host blob redirects (#1581) ;
+2026-12-10T09:55:02 ;   b0db5b83 ; matthieusieben ; Merge branch 'main' into msi/hepa-strip-bypass-header-on-redirect ;
 2026-12-09T10:10:01 ;   e5983484 ; bnewbold ; syntax: AnyATURI helper type for 'at:' URIs which are either global or space (#1591) ;
 2026-12-09T10:05:44 ;   a30ad78e ; bnewbold ; identity: directory constructor with options (#1590) ;
 2026-12-09T10:05:26 ;   58eefe98 ; bnewbold ; AnyATURI: more godoc ;
@@ -23,6 +25,7 @@
 2026-12-08T14:37:55 ;   0b3888c2 ; bnewbold ; Merge branch 'main' into bnewbold/remove-bluepages ;
 2026-12-08T14:26:49 ;   c1f788eb ; bnewbold ; automod: fix typo in client setup (#1583) ;
 2026-12-08T14:13:15 ;   5a8a5dbd ; bnewbold ; automod: fix typo in client setup ;
+2026-12-08T15:45:59 ;   ecd0e6fa ; matthieu ; automod: don't forward x-ratelimit-bypass on cross-host blob redirects ;
 2026-10-30T16:22:42 ;   ca66db41 ; bnewbold ; remove bluepages container build ;
 2026-10-30T16:21:29 ;   3173a796 ; bnewbold ; remove bluepages references ;
 2026-10-30T16:20:40 ;   5465114e ; bnewbold ; remove cmd/bluepages ;

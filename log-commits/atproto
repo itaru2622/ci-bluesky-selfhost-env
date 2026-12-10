@@ -1,3 +1,6 @@
+2026-12-11T02:55:42 ;   36096fcbe ; 3786294+dolciss ; Update Japanese translations (#5414) ;
+2026-12-10T12:23:07 ;   0b9de5b32 ; devinivy ; feat(pds): add repo activity and sync metrics (#6154) ;
+2026-12-09T23:13:15 ;   ba4721bc4 ; mozzius ; Exempt followed accounts from list blocks and list mutes in the data plane (#6080) ;
 2026-12-08T22:58:56 ;   7081935c7 ; foysal ; Skip PDS invite history on open-registration account lookups (#6094) ;
 2026-12-08T15:32:33 ;   be6ddda6e ; foysal ; Block self-service account deletion confirmation after takedown (#6136) ;
 2026-12-07T17:46:57 ;   7efcd999f ; 15894818+treethought ; bsky: simplify search routing (#6143) ;
