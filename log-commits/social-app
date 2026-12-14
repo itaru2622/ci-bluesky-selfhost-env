@@ -1,2 +1,4 @@
+2026-12-14T13:12:24 ;   3a3b5e36b ; spencerfpope ; Fix poll card footer overflow, RTL options and result labels (#12691) ;
+2026-12-14T11:21:55 ;   d27489e34 ; michael.black ; Prefer the author’s handle in the “View post” toast link (#12694) ;
 2026-12-13T19:29:25 ;   fa6679270 ; so.asano ; Fix sharing screenshots to Bluesky on iOS (#12684) ;
 2026-12-12T10:48:01 ;   20343d850 ; 64209066+kwy404 ; Show the misleading link warning for uppercase link text (#12543) ;

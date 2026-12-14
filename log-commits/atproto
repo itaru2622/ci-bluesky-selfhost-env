@@ -1,0 +1,8 @@
+2026-12-14T20:35:20 ;   0d3ed4767 ; foysal ; Ozone: share account acknowledgement across immediate and scheduled takedowns (#6176) ;
+2026-12-14T21:35:00 ;   7cbe6acff ; mozzius ; Ozone: negate labels on every version of an edited post (#6175) ;
+2026-12-14T18:54:17 ;   b6511077f ; matthieusieben ; pds: port the entryway migration test to reserved sockets (#6174) ;
+2026-12-14T10:19:14 ;   6cac99b30 ; baileytownsend ; Allow account migrations and did:web account creation in entryway mode on the PDS  (#5831) ;
+2026-12-14T16:29:45 ;   14ffd7451 ; matthieusieben ; pds: apply the sequencer's SQLite pragmas (#6172) ;
+2026-12-14T14:20:21 ;   40b4a5289 ; matthieusieben ; ci: start dev-infra early, build in parallel with changeset, rename test jobs (#6171) ;
+2026-12-14T13:25:00 ;   c2aca2787 ; matthieusieben ; dev-env: create service profiles' DIDs on the PLC (#6170) ;
+2026-12-14T11:30:50 ;   545fb4dc5 ; matthieusieben ; dev-env: bind test service ports up front, drop get-port (#6161) ;
