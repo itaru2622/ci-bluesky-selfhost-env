@@ -1,3 +1,10 @@
+2026-12-15T11:06:04 ;   72da22f9e ; 15894818+treethought ; bsky: add AppView support for Topic search (#6181) ;
+2026-12-14T21:28:15 ;   1203daf78 ; 41898282+github-actions[bot] ; Version packages (#6180) ; (tag: refs/tags/@atproto/dev-env@0.9.1, tag: refs/tags/@atproto/bsky@0.5.39, tag: refs/tags/@atproto/api@0.34.1)
+2026-12-14T21:25:54 ;   7a60b7758 ; git ; Return app avatar colors as overlay colors (#6179) ;
+2026-12-14T17:34:45 ;   a4a437456 ; 41898282+github-actions[bot] ; Version packages (#6169) ; (tag: refs/tags/@atproto/pds@0.7.1, tag: refs/tags/@atproto/ozone@0.16.17, tag: refs/tags/@atproto/dev-env@0.9.0, tag: refs/tags/@atproto/bsky@0.5.38)
+2026-12-14T17:48:13 ;   ce1adfc4e ; gcwill70 ; ozone/settings: better role checks when managing protected ozone settings (#6178) ;
+2026-12-14T16:29:49 ;   0679eda61 ; git ; Add banners to basic profile views and filter subscribed publication recommendations (#6177) ;
+2026-12-14T14:50:51 ;   280ff3af8 ; git ; Honor record availability in external embed views (#6157) ;
 2026-12-14T20:35:20 ;   0d3ed4767 ; foysal ; Ozone: share account acknowledgement across immediate and scheduled takedowns (#6176) ;
 2026-12-14T21:35:00 ;   7cbe6acff ; mozzius ; Ozone: negate labels on every version of an edited post (#6175) ;
 2026-12-14T18:54:17 ;   b6511077f ; matthieusieben ; pds: port the entryway migration test to reserved sockets (#6174) ;

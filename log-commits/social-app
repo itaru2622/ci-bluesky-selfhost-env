@@ -1,3 +1,11 @@
+2026-12-15T18:49:01 ;   19e6f9841 ; mozzius ; Keep the web composer above the mobile bottom bar (#12716) ;
+2026-12-15T09:34:00 ;   c0ac3e1f0 ; spencerfpope ; Share as image can fail on the second attempt (#12692) ;
+2026-12-15T02:19:38 ;   ed89a3d14 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-15T00:46:17 ;   77b5bc160 ; mozzius ; Backport React Native's faster color cache lookup (#12711) ;
+2026-12-15T00:05:53 ;   5bda85e14 ; mozzius ; Stop iOS laying out truncated text twice on every draw (#12695) ;
+2026-12-14T23:53:45 ;   a40ba94c2 ; mozzius ; Backport React Native's custom font cache on iOS (#12706) ;
+2026-12-14T23:26:09 ;   2d3c5ff21 ; mozzius ; Replace the iOS ScrollView recycling patch with a scroll indicator inset reset (#12686) ;
+2026-12-14T23:25:52 ;   283233420 ; mozzius ; [APP-4037] Show edited posts in the moderation inbox (#12688) ;
 2026-12-14T13:12:24 ;   3a3b5e36b ; spencerfpope ; Fix poll card footer overflow, RTL options and result labels (#12691) ;
 2026-12-14T11:21:55 ;   d27489e34 ; michael.black ; Prefer the author’s handle in the “View post” toast link (#12694) ;
 2026-12-13T19:29:25 ;   fa6679270 ; so.asano ; Fix sharing screenshots to Bluesky on iOS (#12684) ;
