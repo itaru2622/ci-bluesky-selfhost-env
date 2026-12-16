@@ -1,3 +1,6 @@
+2026-12-15T23:21:22 ;   a0c2f47a5 ; rafaeleyng ; bsky: count internal auth by issuer (#6187) ;
+2026-12-15T19:05:00 ;   863373a40 ; rafaeleyng ; bsky: remove the admin password auth (#6186) ;
+2026-12-15T18:10:17 ;   4284aa0e8 ; rafaeleyng ; bsky: accept internal service tokens on app.bsky.contact.sendNotification (#6185) ;
 2026-12-15T11:06:04 ;   72da22f9e ; 15894818+treethought ; bsky: add AppView support for Topic search (#6181) ;
 2026-12-14T21:28:15 ;   1203daf78 ; 41898282+github-actions[bot] ; Version packages (#6180) ; (tag: refs/tags/@atproto/dev-env@0.9.1, tag: refs/tags/@atproto/bsky@0.5.39, tag: refs/tags/@atproto/api@0.34.1)
 2026-12-14T21:25:54 ;   7a60b7758 ; git ; Return app avatar colors as overlay colors (#6179) ;

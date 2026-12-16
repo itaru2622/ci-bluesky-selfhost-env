@@ -1,3 +1,13 @@
+2026-12-16T21:01:42 ;   06de1eaa0 ; mozzius ; [APP-4320] Make more iOS native deps SwiftPM-ready (#12730) ;
+2026-12-16T17:47:27 ;   b1de2c4c2 ; mozzius ; [APP-4317] Skip response validation on appview and chat clients (#12728) ;
+2026-12-16T17:42:39 ;   ce558d383 ; mozzius ; Remove Bitdrift (#12733) ;
+2026-12-16T16:52:40 ;   6b88a20a1 ; mozzius ; Show the edited version of a post when replying to it (#12719) ;
+2026-12-16T15:36:45 ;   387ee4272 ; mozzius ; Enable Sentry JS profiling in TestFlight (#12725) ;
+2026-12-16T02:14:06 ;   97739cf96 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-15T14:19:04 ;   30d6b1676 ; 260543580+ds-boyce ; Fix web alt-text dialog stacking (#12720) ;
+2026-12-16T00:13:15 ;   87883fec6 ; mozzius ; Revert #5504, left-align timestamp on Android (#11351) ;
+2026-12-15T15:54:16 ;   c4bdd66a5 ; spencerfpope ; [APP-4154] Attaching a poll to a post (#12651) ;
+2026-12-15T15:32:13 ;   afa4c4e2a ; spencerfpope ; Render sortable list rows in data order (#12718) ;
 2026-12-15T18:49:01 ;   19e6f9841 ; mozzius ; Keep the web composer above the mobile bottom bar (#12716) ;
 2026-12-15T09:34:00 ;   c0ac3e1f0 ; spencerfpope ; Share as image can fail on the second attempt (#12692) ;
 2026-12-15T02:19:38 ;   ed89a3d14 ; 1270099+pfrazee ; Nightly source-language update ;
