@@ -1,3 +1,14 @@
+2026-12-17T21:37:06 ;   d955452c1 ; mozzius ; Keep text glyphs for symbols in the iOS emoji fallback (#12748) ;
+2026-12-17T09:19:43 ;   3a8e0c8eb ; 260543580+ds-boyce ; Add a dismissible hint to post view counts (#12741) ;
+2026-12-17T10:51:05 ;   79dccd277 ; git ; [APP-3728] Send video watch time to Discover as feed feedback (#12287) ;
+2026-12-17T17:57:09 ;   ebc660785 ; mozzius ; Use the system emoji fallback on iOS instead of splitting emoji (#12747) ;
+2026-12-17T13:44:01 ;   9ff9fe7e2 ; 10959775+mozzius ; Nightly source-language update ;
+2026-12-17T15:41:57 ;   7640ffc89 ; mozzius ; Disambiguate the share sheet’s “Email” and “Messages” labels for translators (#12743) ;
+2026-12-17T00:24:40 ;   cc71349c9 ; 49699333+dependabot[bot] ; Bump vite from 8.3.1 to 8.3.7 in /bskyembed (#12738) ;
+2026-12-17T10:22:06 ;   1a55b0293 ; mozzius ; Bump @bsky.app/video to 0.5.2 (#12618) ;
+2026-12-17T02:15:25 ;   33e416158 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-16T23:31:04 ;   f6749a86d ; mozzius ; Bump Reanimated to 4.8.1 and Worklets to 0.14.1 (#12705) ;
+2026-12-16T22:48:03 ;   04918960e ; mozzius ; [APP-4320] Bump react-native-view-shot to 6.4 (#12735) ;
 2026-12-16T21:01:42 ;   06de1eaa0 ; mozzius ; [APP-4320] Make more iOS native deps SwiftPM-ready (#12730) ;
 2026-12-16T17:47:27 ;   b1de2c4c2 ; mozzius ; [APP-4317] Skip response validation on appview and chat clients (#12728) ;
 2026-12-16T17:42:39 ;   ce558d383 ; mozzius ; Remove Bitdrift (#12733) ;
