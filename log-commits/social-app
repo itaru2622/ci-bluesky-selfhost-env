@@ -1,3 +1,17 @@
+2026-12-18T16:12:09 ;   6b4e59d4b ; mozzius ; Don't mount far-away pinned feed pages on Home (#12767) ;
+2026-12-18T08:51:07 ;   b44f52c64 ; spencerfpope ; [APP-4275] Support poll theme colors (#12737) ;
+2026-12-18T08:41:11 ;   b4b6a1201 ; spencerfpope ; [APP-4155] Implement poll duration (#12717) ;
+2026-12-18T08:28:40 ;   eab249adc ; spencerfpope ; [APP-4156] Reorder options (#12657) ;
+2026-12-18T08:28:20 ;   0f0758fe1 ; spencerfpope ; Keep a sortable list drop when a new drag starts during its snap (#12746) ;
+2026-12-18T11:22:44 ;   8ece4a7a5 ; mozzius ; APP-2508: Route moderation pushes to their channel and keep one “Miscellaneous” channel on Android (#12756) ;
+2026-12-18T11:10:28 ;   5567348a5 ; mozzius ; Remove post editing gates, limit edit posts NUX to pre-launch accounts (#12759) ;
+2026-12-18T10:33:01 ;   f3a93d8a6 ; mozzius ; APP-2507: Put Android notification channels in groups so they don't all land in “Other” (#12754) ;
+2026-12-18T10:26:18 ;   7f37c4a56 ; mozzius ; Show the post image in push notifications on iOS (#12752) ;
+2026-12-17T20:15:40 ;   740917fde ; git ; Atmosphere components general cleanup (#12753) ;
+2026-12-18T02:14:43 ;   0184bfea4 ; 1270099+pfrazee ; Nightly source-language update ;
+2026-12-17T15:04:06 ;   fa533fe86 ; git ; Refresh Atmosphere card designs and interactions (#12712) ;
+2026-12-17T22:50:54 ;   ccfd8e40f ; mozzius ; APP-2507: Show DMs that arrive while the app is open on Android (#11967) ;
+2026-12-17T22:50:37 ;   6ea3aa854 ; mozzius ; APP-2507: Replace the expo-notifications patch and put DMs in a working channel on Android (#11958) ;
 2026-12-17T21:37:06 ;   d955452c1 ; mozzius ; Keep text glyphs for symbols in the iOS emoji fallback (#12748) ;
 2026-12-17T09:19:43 ;   3a8e0c8eb ; 260543580+ds-boyce ; Add a dismissible hint to post view counts (#12741) ;
 2026-12-17T10:51:05 ;   79dccd277 ; git ; [APP-3728] Send video watch time to Discover as feed feedback (#12287) ;
