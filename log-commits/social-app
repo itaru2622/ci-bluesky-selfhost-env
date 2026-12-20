@@ -1,2 +1,5 @@
+2026-12-20T17:44:32 ;   b9033569e ; mozzius ; Backport expo/expo#55806 so default/namespace imports are lazy (#12768) ;
+2026-12-20T09:25:30 ;   a05c81540 ; spencerfpope ; [APP-4274] Support media embeds alongside polls (#12749) ;
+2026-12-20T02:14:02 ;   cbe01818a ; 1270099+pfrazee ; Nightly source-language update ;
 2026-12-19T12:27:38 ;   bb89e0f41 ; mozzius ; [APP-4360] Show "Tap to retry" when a DM fails to send offline (#12777) ;
 2026-12-19T11:25:08 ;   e6660c100 ; mozzius ; Add InlineMenu for native platform menus (#12663) ;
