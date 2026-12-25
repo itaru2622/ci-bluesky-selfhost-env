@@ -1,3 +1,5 @@
+2026-12-23T12:20:00 ;   15c6a378 ; rafaeleyng ; feat(automod): support internal AppView lookups (#1606) ;
+2026-12-23T11:57:55 ;   56fd9606 ; rafaeleyng ; feat(automod): support internal AppView lookups ;
 2026-12-22T16:24:39 ;   81de3b7e ; rafaeleyng ; APP-4367: add remaining internal AppView clients (#1604) ;
 2026-12-22T15:58:12 ;   a932b70d ; rafaeleyng ; APP-4367: add remaining internal AppView clients ;
 2026-12-21T18:26:14 ;   dfe75de2 ; bnewbold ; build(deps-dev): bump vite from 8.3.4 to 8.4.4 in /cmd/relay/relay-admin-ui (#1598) ;
